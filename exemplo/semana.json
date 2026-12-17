@@ -1,0 +1,67 @@
+{
+  "caregiver": "Marina (fictional)",
+  "hours_per_week": 42,
+  "sleep_hours": 6.5,
+  "breaks_per_week": 3,
+  "tasks": [
+    {
+      "name": "Medication and meals",
+      "hours": 14,
+      "delegable": false,
+      "category": "care"
+    },
+    {
+      "name": "Night supervision",
+      "hours": 10,
+      "delegable": false,
+      "category": "care"
+    },
+    {
+      "name": "Groceries and pharmacy",
+      "hours": 4,
+      "delegable": true,
+      "category": "errands"
+    },
+    {
+      "name": "House cleaning",
+      "hours": 5,
+      "delegable": true,
+      "category": "home"
+    },
+    {
+      "name": "Paperwork and calls",
+      "hours": 3,
+      "delegable": true,
+      "category": "admin"
+    },
+    {
+      "name": "Transport to appointments",
+      "hours": 4,
+      "delegable": true,
+      "category": "errands"
+    },
+    {
+      "name": "Companionship and walks",
+      "hours": 2,
+      "delegable": true,
+      "category": "social"
+    }
+  ],
+  "network": [
+    {
+      "name": "Paulo",
+      "relation": "brother",
+      "hours_available": 6
+    },
+    {
+      "name": "Ana",
+      "relation": "neighbour",
+      "hours_available": 4
+    },
+    {
+      "name": "Community group",
+      "relation": "volunteers",
+      "hours_available": 3
+    }
+  ]
+}
