@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect width="760" height="360" rx="28" fill="#171126"/>
+<g fill="#2a1f4d" opacity="0.85"><ellipse cx="130" cy="52" rx="120" ry="34"/><ellipse cx="620" cy="330" rx="170" ry="40"/><ellipse cx="700" cy="48" rx="90" ry="26"/></g>
+<text x="36" y="52" font-family="sans-serif" font-size="24" font-weight="700" fill="#ede9fe">ARA 1168 — Caregiver Support</text>
+<text x="36" y="78" font-family="sans-serif" font-size="14" fill="#c4b5fd">Demo week · band heavy · coverage 72.2% of delegable hours</text>
+<text x="36" y="132" font-family="sans-serif" font-size="14" fill="#ddd6fe">Load score</text>
+<rect x="210" y="116" width="400" height="22" rx="11" fill="#2e2452"/>
+<rect x="210" y="116" width="224" height="22" rx="11" fill="#c4b5fd"/>
+<text x="624" y="132" font-family="sans-serif" font-size="14" fill="#ede9fe">56.0/100</text>
+<text x="36" y="176" font-family="sans-serif" font-size="14" fill="#ddd6fe">Projected score</text>
+<rect x="210" y="160" width="400" height="22" rx="11" fill="#2e2452"/>
+<rect x="210" y="160" width="132" height="22" rx="11" fill="#7dd3fc"/>
+<text x="624" y="176" font-family="sans-serif" font-size="14" fill="#ede9fe">33.0/100</text>
+<text x="36" y="220" font-family="sans-serif" font-size="14" fill="#ddd6fe">Delegable hours</text>
+<rect x="210" y="204" width="400" height="22" rx="11" fill="#2e2452"/>
+<rect x="210" y="204" width="360" height="22" rx="11" fill="#f0abfc"/>
+<text x="624" y="220" font-family="sans-serif" font-size="14" fill="#ede9fe">18.0h</text>
+<text x="36" y="264" font-family="sans-serif" font-size="14" fill="#ddd6fe">Relief hours</text>
+<rect x="210" y="248" width="400" height="22" rx="11" fill="#2e2452"/>
+<rect x="210" y="248" width="260" height="22" rx="11" fill="#86efac"/>
+<text x="624" y="264" font-family="sans-serif" font-size="14" fill="#ede9fe">13.0h</text>
+<text x="36" y="308" font-family="sans-serif" font-size="14" fill="#ddd6fe">Network hours</text>
+<rect x="210" y="292" width="400" height="22" rx="11" fill="#2e2452"/>
+<rect x="210" y="292" width="260" height="22" rx="11" fill="#fda4af"/>
+<text x="624" y="308" font-family="sans-serif" font-size="14" fill="#ede9fe">13.0h</text>
+<text x="36" y="342" font-family="sans-serif" font-size="12" fill="#a78bfa">Planning aid only — does not replace health or psychosocial professionals.</text>
+</svg>
